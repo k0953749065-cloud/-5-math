@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>五年級數學互動樂園</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+      background-color: #FFF9F0;
+      color: #2D3748;
+      min-height: 100vh;
+      padding: 32px 20px 60px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: #FFD166;
+      color: #5C4300;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      color: #1A202C;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.05rem;
+      color: #64748B;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    /* 卡片共用樣式 */
+    .card {
+      background: #FFFFFF;
+      border-radius: 24px;
+      padding: 24px;
+      text-decoration: none;
+      color: inherit;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border: 3px solid transparent;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    /* 已開放單元的互動效果 */
+    .card.active {
+      border-color: #34D399;
+      background: linear-gradient(180deg, #FFFFFF 0%, #F0FDF4 100%);
+      cursor: pointer;
+    }
+
+    .card.active:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 14px 28px rgba(52, 211, 153, 0.22);
+    }
+
+    /* 預留中單元的樣式 */
+    .card.coming-soon {
+      background-color: #F8FAFC;
+      border: 2px dashed #CBD5E1;
+      box-shadow: none;
+      opacity: 0.8;
+      cursor: default;
+    }
+
+    .unit-tag {
+      display: inline-block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 12px;
+      margin-bottom: 14px;
+      width: fit-content;
+    }
+
+    .active .unit-tag {
+      background-color: #D1FAE5;
+      color: #065F46;
+    }
+
+    .coming-soon .unit-tag {
+      background-color: #E2E8F0;
+      color: #64748B;
+    }
+
+    .icon {
+      font-size: 2.6rem;
+      margin-bottom: 12px;
+    }
+
+    .card h2 {
+      font-size: 1.35rem;
+      margin-bottom: 8px;
+      color: #1E293B;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #64748B;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      text-align: center;
+      font-weight: 700;
+      padding: 10px 16px;
+      border-radius: 14px;
+      font-size: 1rem;
+    }
+
+    .active .btn {
+      background-color: #10B981;
+      color: #FFFFFF;
+    }
+
+    .coming-soon .btn {
+      background-color: #E2E8F0;
+      color: #94A3B8;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: #94A3B8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">國小五年級數學</div>
+      <h1>🚀 數學互動冒險樂園</h1>
+      <p>點選下方的單元卡片，開始你的數學挑戰吧！</p>
+    </header>
+
+    <main class="grid">
+      <!-- ==================== 第 8 單元（已開放） ==================== -->
+      <a class="card active" href="https://k0953749065-cloud.github.io/math-L8/">
+        <div>
+          <span class="unit-tag">第 8 單元</span>
+          <div class="icon">🌱</div>
+          <h2>皮克敏數學探險隊</h2>
+          <p>跟著皮克敏一起出發，完成互動數學任務！</p>
+        </div>
+        <div class="btn">開始挑戰 →</div>
+      </a>
+
+      <!-- ==================== 預留單元卡片（日後開放只要改成 <a class="card active" href="檔名.html">） ==================== -->
+      <div class="card coming-soon">
+        <div>
+          <span class="unit-tag">第 9 單元</span>
+          <div class="icon">📐</div>
+          <h2>單元名稱預留</h2>
+          <p>新的數學關卡正在製作中，敬請期待！</p>
+        </div>
+        <div class="btn">即將推出</div>
+      </div>
+
+      <div class="card coming-soon">
+        <div>
+          <span class="unit-tag">第 10 單元</span>
+          <div class="icon">🧩</div>
+          <h2>單元名稱預留</h2>
+          <p>新的數學關卡正在製作中，敬請期待！</p>
+        </div>
+        <div class="btn">即將推出</div>
+      </div>
+
+      <div class="card coming-soon">
+        <div>
+          <span class="unit-tag">綜合挑戰</span>
+          <div class="icon">🏆</div>
+          <h2>期末總複習</h2>
+          <p>整合各單元的綜合大挑戰，敬請期待！</p>
+        </div>
+        <div class="btn">即將推出</div>
+      </div>
+    </main>
+
+    <footer>
+      五年級數學互動學習網站
+    </footer>
+  </div>
+</body>
+</html>
